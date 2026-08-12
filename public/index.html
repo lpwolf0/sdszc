@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SDSZC development environment status" />
+    <title>SDSZC | Ready to build</title>
+    <style>
+      @media (max-width: 680px) {
+        .shell { padding: 24px !important; }
+        .header { align-items: flex-start !important; flex-direction: column !important; }
+        .title { font-size: 42px !important; }
+        .status-row { align-items: flex-start !important; flex-direction: column !important; }
+      }
+
+      .link:hover { color: #ffffff !important; }
+    </style>
+  </head>
+  <body style="margin: 0; background: #0b1117; color: #f5f7f8; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+    <main class="shell" style="box-sizing: border-box; display: flex; min-height: 100vh; padding: 48px;">
+      <section style="box-sizing: border-box; display: flex; flex: 1; flex-direction: column; justify-content: space-between; margin: 0 auto; max-width: 1120px; width: 100%;">
+        <header class="header" style="align-items: center; display: flex; gap: 24px; justify-content: space-between;">
+          <div style="align-items: center; display: flex; gap: 12px;">
+            <div style="align-items: center; background: #e7ff57; border-radius: 10px; color: #0b1117; display: flex; font-size: 14px; font-weight: 800; height: 38px; justify-content: center; letter-spacing: -0.03em; width: 38px;">SZ</div>
+            <span style="font-size: 15px; font-weight: 700; letter-spacing: 0.12em;">SDSZC</span>
+          </div>
+          <div style="align-items: center; border: 1px solid #27313a; border-radius: 999px; display: flex; gap: 9px; padding: 8px 13px;">
+            <span style="background: #54d98c; border-radius: 50%; box-shadow: 0 0 0 4px rgba(84, 217, 140, 0.12); height: 8px; width: 8px;"></span>
+            <span style="color: #b8c1c8; font-size: 13px; font-weight: 600;">Environment online</span>
+          </div>
+        </header>
+
+        <div style="padding: 96px 0;">
+          <p style="color: #e7ff57; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; margin: 0 0 22px; text-transform: uppercase;">Alloy development workspace</p>
+          <h1 class="title" style="font-size: clamp(48px, 8vw, 88px); letter-spacing: -0.065em; line-height: 0.96; margin: 0; max-width: 860px;">A clean start,<br />ready to become more.</h1>
+          <p style="color: #98a4ad; font-size: 18px; line-height: 1.65; margin: 30px 0 0; max-width: 590px;">The SDSZC repository is running in Docker and connected to the Alloy preview. The foundation is intentionally small, reliable, and ready for the first product iteration.</p>
+        </div>
+
+        <footer class="status-row" style="align-items: center; border-top: 1px solid #27313a; display: flex; gap: 24px; justify-content: space-between; padding-top: 24px;">
+          <div style="display: flex; gap: 32px;">
+            <div>
+              <div style="color: #6f7d87; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 7px; text-transform: uppercase;">Runtime</div>
+              <div style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px;">NGINX / Docker</div>
+            </div>
+            <div>
+              <div style="color: #6f7d87; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 7px; text-transform: uppercase;">App port</div>
+              <div style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px;">3000</div>
+            </div>
+          </div>
+          <a class="link" href="https://github.com/lpwolf0/sdszc" style="color: #98a4ad; font-size: 14px; text-decoration: none; transition: color 160ms ease;">View repository &rarr;</a>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
